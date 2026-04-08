@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wwaKzZiBCIk=",
+  "success": true,
+  "projectFilePath": "/home/fernando/RiderProjects/GestorBancario/PrestamoBancario/PrestamoBancario/LoanManagement.WebApi/LoanManagement.WebApi.csproj",
+  "expectedPackageFiles": [
+    "/home/fernando/.nuget/packages/microsoft.aspnetcore.openapi/9.0.4/microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "/home/fernando/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

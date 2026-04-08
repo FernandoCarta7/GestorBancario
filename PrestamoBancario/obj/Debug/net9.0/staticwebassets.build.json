@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "3Iq62Odwy2Hg5isCQwvFJFk5luWLUjvGbVlIz85WMLM=",
+  "Source": "PrestamoBancario",
+  "BasePath": "_content/PrestamoBancario",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
